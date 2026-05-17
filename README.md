@@ -1,20 +1,36 @@
 # Junior QA Engineer
 
-## About me
-Junior QA Engineer focused on web and API testing.
+## Обо мне
+Начинающий QA-инженер с практикой тестирования веб-приложений и REST API.
 
-### Skills
+Работаю с:
+- Postman
+- Chrome DevTools
+- GitHub Issues
+- тест-кейсами
+- чек-листами
+- баг-репортами
+
+Изучаю Python и автоматизацию тестирования.
+
+---
+
+## Навыки
 - Manual Testing
 - REST API Testing
 - Postman
 - Chrome DevTools
 - GitHub Issues
 - SQL
-- Python basics
+- Python
 
-### Portfolio
-- Marketplace Testing Portfolio:
+---
+
+## Портфолио
+Marketplace Testing Portfolio:
 https://github.com/lostmary-cmd/marketplace-testing
 
-### Contacts
-Telegram: @Slavonzorro
+---
+
+## Контакты
+Telegram: @slavonzorro
