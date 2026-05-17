@@ -1,16 +1,20 @@
-## Hi there 👋
+# Junior QA Engineer
 
-<!--
-**lostmary-cmd/lostmary-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
+Junior QA Engineer focused on web and API testing.
 
-Here are some ideas to get you started:
+### Skills
+- Manual Testing
+- REST API Testing
+- Postman
+- Chrome DevTools
+- GitHub Issues
+- SQL
+- Python basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Portfolio
+- Marketplace Testing Portfolio:
+https://github.com/lostmary-cmd/marketplace-testing
+
+### Contacts
+Telegram: @Slavonzorro
